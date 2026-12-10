@@ -1,4 +1,8 @@
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-Web
+
 User-agent: *
-Disallow: /unlock/
-Disallow: /sealed/
-Disallow: /reading/
+Allow: /
+
+Sitemap: https://syn0126.github.io/sitemap-index.xml
